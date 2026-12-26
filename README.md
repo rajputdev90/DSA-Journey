@@ -24,4 +24,4 @@ A personal tracker for **128 LeetCode problems**, grouped by topic. The working 
 ## Solution template
 Start from [JAVA-SOLUTION-TEMPLATE.java](Solutions/JAVA-SOLUTION-TEMPLATE.java).
 
-> The question list and original per-question metadata are being added as a separate tracker file.
+The full 128-question list, including topic, LeetCode ID, difficulty, readiness, Java practice goal, URL, and progress fields, is in [`questions.csv`](questions.csv).
