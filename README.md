@@ -1,27 +1,25 @@
-# DSA Journey — Java
+# DSA Journey — Interactive LeetCode Tracker
 
-A personal tracker for **128 LeetCode problems**, grouped by topic. The working language for solutions is **Java**.
+**Open the tracker:** [Launch the dashboard](https://rajputdev90.github.io/DSA-Journey/)
 
-## Progress
-- Total: 128
-- Solved: update the checklist as you progress
-- Status: all questions begin as **Not started**
+This is an interactive dashboard for your 128 LeetCode questions. Every problem opens its own detail view.
 
-## How to use
-1. Open the question list and choose a problem.
-2. Solve it on LeetCode, then add your Java solution under the matching topic folder in `Solutions/`.
-3. Record your status, attempts, solved date, and notes in the tracker.
-4. Commit your changes regularly.
+## What you can do
+- Browse all 128 questions, grouped by topic.
+- Search by problem name or LeetCode ID; filter by topic, difficulty, and status.
+- Open any question separately and jump to its LeetCode page.
+- Track **Not started / In progress / Solved / Need revision**.
+- Record attempts, solved date, personal notes, and your Java solution for each problem.
+- See solved count and completion percentage on the dashboard.
+- Export/import your progress as a JSON backup.
 
-## Topics
-1. [Loops and number logic](Solutions/Loops-and-number-logic/)
-2. [Array scans and sums](Solutions/Array-scans-and-sums/)
-3. [Array updates and sorting](Solutions/Array-updates-and-sorting/)
-4. [Strings and character counts](Solutions/Strings-and-character-counts/)
-5. [Binary search](Solutions/Binary-search/)
-6. [2D arrays and matrices](Solutions/2D-arrays-and-matrices/)
+## Enable the live dashboard (one-time setup)
+1. In this repository, open **Settings → Pages**.
+2. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Select branch **main**, folder **/(root)**, then click **Save**.
+4. Wait for GitHub Pages to publish. Then open https://rajputdev90.github.io/DSA-Journey/.
 
-## Solution template
-Start from [JAVA-SOLUTION-TEMPLATE.java](Solutions/JAVA-SOLUTION-TEMPLATE.java).
+## Important about saved progress
+Progress is stored in your browser on the device you use. It is not automatically synced to GitHub or across devices. Use **Export progress** regularly; **Import progress** restores a backup.
 
-The full 128-question list, including topic, LeetCode ID, difficulty, readiness, Java practice goal, URL, and progress fields, is in [`questions.csv`](questions.csv).
+Your original list remains in [questions.csv](questions.csv).
